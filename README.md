@@ -10,6 +10,8 @@ An MCP server that provides cryptocurrency project data from [Mobula.io](https:/
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/crypto-projects-mcp)](https://archestra.ai/mcp-catalog/kukapay__crypto-projects-mcp)
+
 
 ## Features
 
